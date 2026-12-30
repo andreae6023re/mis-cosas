@@ -244,7 +244,7 @@ function localCacheFromState(){
  Object.keys(state).forEach(k=>{
   if(k==='view'||k==='cloudSyncError')return;
   if(k==='calendarMonth'||k==='sportMonth'||k==='sportStepGoal'){localStorage.setItem(KEY+k,String(state[k]||''));return}
-  if(Array.isArray(state[k])||k==='settings'||k==='menu'||k==='shoppingChecks'||k==='prepDone')localStorage.setItem(KEY+k,JSON.stringify(state[k]));
+  if(Array.isArray(state[k])||k==='settings'||k==='menu'||k==='shoppingChecks'||k==='prepDone'||k==='soft75')localStorage.setItem(KEY+k,JSON.stringify(state[k]));
  });
  if(typeof expenseCategories==='object')localStorage.setItem(KEY+'expenseCategories',JSON.stringify(expenseCategories));
 }
